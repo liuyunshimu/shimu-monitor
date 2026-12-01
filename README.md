@@ -40,23 +40,23 @@
 
 ### 多路监控（12 路同屏）
 
-![多路监控](docs/images/console.jpg)
+![多路监控](console.jpg)
 
 ### 值班大屏
 
-![值班大屏](docs/images/console1.jpg)
+![值班大屏](console1.jpg)
 
 ### 告警中心（七类事件聚合）
 
-![告警中心](docs/images/console2.jpg)
+![告警中心](console2.jpg)
 
 ### 全功能面板
 
-![全功能面板](docs/images/console3.jpg)
+![全功能面板](console3.jpg)
 
 ### 微信小程序
 
-![微信小程序](docs/images/miniapp.jpg)
+![微信小程序](minaapp.jpg)
 
 > 更多界面请以实际安装版本为准。截图中的摄像头画面已做展示用途，请勿包含真实隐私信息。
 
