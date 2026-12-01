@@ -85,7 +85,7 @@
 
 - 遇到问题，请在 [Issues](https://github.com/fcjkdy-ops/shimu-monitor/issues) 提交，尽量附上设备型号与复现步骤。
 - 想了解最新动态，Watch 本仓库。
-- 商务合作 / 定制需求，邮件联系：_（你的邮箱）_
+- 商务合作 / 定制需求，微信联系：xiaoyao850815(注明来意)
 
 ---
 
