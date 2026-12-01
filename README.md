@@ -2,21 +2,24 @@
 
 > 运行在飞牛 fnOS 上的本地智能监控软件 —— 开箱即用，数据不出家门。
 
-![版本](https://img.shields.io/badge/version-8.5.x-blue)
+![版本](https://img.shields.io/badge/version-8.5.44-blue)
 ![平台](https://img.shields.io/badge/platform-fnOS-orange)
 ![许可](https://img.shields.io/badge/license-Commercial-red)
 ![状态](https://img.shields.io/badge/status-Active-brightgreen)
+![下载](https://img.shields.io/badge/download-Quark网盘-ff8c00)
 
 **拾暮**是一款面向飞牛 fnOS（飞牛私有云）生态的消费级智能监控软件。它把「NAS 监控」这件事做到普通家庭也能上手：多品牌摄像头自动整合、微信小程序远程查看、AI 明火 / 烟雾检测，全程图形界面，不用写配置。
 
 > ⚠️ **本仓库用于发布官方文档、更新公告与问题反馈**，源码暂不开放。软件本体请下载 .fpk 安装包手动安装（见下方「快速开始」）。
+>
+> 📥 **最新版本：8.5.44** — [夸克网盘下载](https://pan.quark.cn/s/8ebd45e6e50d)
 
 ---
 
 ## ✨ 核心特性
 
 - 📷 **多品牌自动整合** —— 海康、大华、TP-LINK、萤石、宇视、小米等主流摄像头图形界面添加，自动发现局域网设备，不用手抄 RTSP 地址。
-- 📱 **微信小程序远程查看** —— 无需公网 IP，扫码绑定小程序，出门随时看实时画面与回放。
+- 📱 **微信小程序远程查看** —— 无需公网 IP，扫码绑定小程序，出门随时看实时画面与回放。（进阶付费功能）
 - 🔥 **AI 明火 & 烟雾检测** —— 自研检测模型，厨房明火、抽烟、烟雾第一时间报警，守护独居老人与家庭安全。
 - 🔒 **数据不出家门** —— 录像存于本地 NAS，本地推理为主，隐私由你掌控。
 - 🚀 **开箱即用** —— 下载 .fpk 安装包手动安装，三步看到画面，不需要懂 Docker 或 YAML。
@@ -25,11 +28,11 @@
 
 ## 🚀 快速开始
 
-1. 下载拾暮本地安装包（.fpk），在飞牛 fnOS「应用中心」→「手动安装」上传并安装。
+1. 下载拾暮本地安装包（.fpk）：[夸克网盘下载](https://pan.quark.cn/s/8ebd45e6e50d)，在飞牛 fnOS「应用中心」→「手动安装」上传并安装。
 2. 进入管理台，点「添加设备」，自动扫描局域网摄像头并选中。
-3. 扫码绑定微信小程序，出门也能看。
+3. 扫码绑定微信小程序，出门也能看。（小程序远程查看为付费功能）
 
-详细教程见 [飞牛社区安装教程](https://club.fnnas.com/) 或本仓库 [docs/安装教程.md](docs/安装教程.md)。
+详细安装教程见飞牛社区「拾暮」板块。
 
 ---
 
@@ -64,7 +67,7 @@
 
 ## 🐛 反馈与支持
 
-- 遇到问题，请在 [Issues](https://github.com/你的用户名/shimu-monitor/issues) 提交，尽量附上设备型号与复现步骤。
+- 遇到问题，请在 [Issues](https://github.com/fcjkdy-ops/shimu-monitor/issues) 提交，尽量附上设备型号与复现步骤。
 - 想了解最新动态，Watch 本仓库。
 - 商务合作 / 定制需求，邮件联系：_（你的邮箱）_
 
